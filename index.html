@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جشن پیوند مهین و مرتضی</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #ffffff;
+            --secondary-bg: #fff7f9; /* A soft pinkish background */
+            --text-color: #6d5b5b; /* A softer brown */
+            --primary-accent: #7a526f; /* Cheerful rose pink */
+            --secondary-accent: #7a526f; /* A slightly deeper pink for buttons */
+            --white: #ffffff;
+              --pink-1: #ffe4ec;
+  --pink-2: #ffb8cf;
+  --pink-3: #ff8fb3;
+  --ink: #5b3452;
+  --glass: rgba(255,255,255,0.55);
+  --glass-border: rgba(255,255,255,0.8);
+        }
+
+        /* تم صورتیِ لطیف و هماهنگ با طرح شما */
+
+.countdown-wrapper{
+  direction: rtl;
+  max-width: 700px;
+  margin: 24px auto;
+  padding: 24px;
+  border-radius: 16px;
+  background: radial-gradient(1200px 800px at 70% -10%, var(--pink-1), #fff) no-repeat,
+              linear-gradient(135deg, #fff 0%, var(--pink-1) 100%);
+  box-shadow: 0 12px 40px rgba(255,143,179,0.25);
+  backdrop-filter: blur(6px);
+  text-align: center;
+  color: var(--ink);
+}
+
+.countdown-title{
+  margin: 0 0 16px 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+}
+
+.countdown {
+  display: flex;
+  flex-direction: row;        /* چیدمان افقی */
+  justify-content: flex-start; /* همه بچسبن به چپ */
+  align-items: flex-end;      /* همه از پایین تراز بشن */
+  gap: 14px;                  /* فاصله بین آیتم‌ها */
+}
+
+/* ترتیب نمایش — کوچک‌ترین عدد اول سمت راست */
+.time-box:nth-child(1) { order: 3; } /* روز */
+.time-box:nth-child(2) { order: 2; } /* ساعت */
+.time-box:nth-child(3) { order: 1; } /* دقیقه */
+.time-box:nth-child(4) { order: 0; } /* ثانیه */
+.time-box{
+  width: 120px;
+  padding: 16px 10px;
+  border-radius: 14px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 10px 24px rgba(255,184,207,0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.time-box:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px rgba(255,184,207,0.35);
+}
+
+.time-box span{
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.time-box small{
+  margin-top: 6px;
+  font-size: .9rem;
+  color: #7a526f;
+}
+
+.countdown-note{
+  margin-top: 14px;
+  font-size: .95rem;
+  color: #7a526f;
+  min-height: 1.2em;
+}
+
+/* واکنش‌گرا */
+@media (max-width: 420px){
+  .time-box{ width: 100px; padding: 14px 8px; }
+  .time-box span{ font-size: 1.9rem; }
+}
+
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: var(--secondary-bg);
+            color: var(--text-color);
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            margin: auto;
+            background: var(--primary-bg);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+            border: 1px solid #fdeef3;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header p {
+            font-size: 1.1em;
+            margin-top: 0;
+            color: var(--primary-accent);
+        }
+
+        h1 {
+            font-family: 'Lalezar', cursive;
+            font-size: 3.5em;
+            color: var(--primary-accent);
+            margin: 10px 0;
+            letter-spacing: 1px;
+        }
+
+        .couple-illustration {
+            width: 150px;
+            height: auto;
+            margin: 15px auto 25px;
+            color: var(--primary-accent);
+            opacity: 0.9;
+        }
+
+        .intro-text {
+            font-size: 1.1em;
+            line-height: 1.9;
+            margin: 20px 0 30px;
+        }
+
+        #countdown {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+            direction: ltr;
+        }
+
+        .time-box {
+            background: var(--secondary-bg);
+            padding: 15px;
+            border-radius: 10px;
+            width: 80px;
+        }
+
+        .time-box div:first-child {
+            font-size: 2em;
+            font-weight: 700;
+            color: var(--secondary-accent);
+        }
+
+        .time-box div:last-child {
+            font-size: 0.8em;
+            color: var(--text-color);
+        }
+        
+        .divider {
+            height: 1px;
+            background: #fdeef3;
+            margin: 40px 0;
+        }
+
+        .details h2 {
+            font-family: 'Lalezar', cursive;
+            font-size: 1.8em;
+            color: var(--secondary-accent);
+            margin-bottom: 20px;
+        }
+
+        .details p {
+            font-size: 1.2em;
+            margin: 8px 0;
+        }
+
+        .nav-buttons {
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: block;
+            background: var(--secondary-accent);
+            color: var(--white);
+            padding: 16px;
+            margin: 12px auto;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            width: 90%;
+            box-shadow: 0 5px 15px rgba(209, 141, 161, 0.3);
+        }
+
+        .btn:hover {
+            background-color: #c88095;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(209, 141, 161, 0.4);
+        }
+        .qr-code {
+            margin-top: 30px;
+        }
+
+        .qr-code img {
+            width: 150px;
+            height: 150px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+        
+        footer {
+            margin-top: 30px;
+            font-size: 1em;
+        }
+       .center-blocks {
+  display: flex;
+  justify-content: center;   / افقی وسط /
+  align-items: center;       / عمودی وسط /
+  height: 398px;              / ارتفاع بخش /
+  margin-top: 10px;
+}
+.center-blocks img {
+  max-width: 100%;
+  height: auto;
+}
+
+.flower {
+  position: fixed;
+  top: -10px;
+  font-size: 16px;
+  animation: fall linear forwards;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <p>به نام آفریدگار عشق</p>
+            <h1>مهین و مرتضی</h1>       
+    
+  <div class="center-blocks">
+    <img src="images/banner-800.png" alt="banner">
+  
+</div>
+
+        </div>
+ 
+
+        <p class="intro-text">
+            با قلبی سرشار از مهر، شما را به جشن آغاز سفر مشترکمان دعوت می‌کنیم.
+            حضور گرمتان در این شب خاطره‌انگیز، زیباترین هدیه برای ماست.
+        </p>
+
+       <div class="countdown-wrapper">
+  <h2 class="countdown-title">شمارش معکوس تا ۲۵ شهریور ساعت ۱۹</h2>
+
+  <div class="countdown">
+    <div class="time-box">
+      <span id="days">۰۰</span>
+      <small>روز</small>
+    </div>
+    <div class="time-box">
+      <span id="hours">۰۰</span>
+      <small>ساعت</small>
+    </div>
+    <div class="time-box">
+      <span id="minutes">۰۰</span>
+      <small>دقیقه</small>
+    </div>
+    <div class="time-box">
+      <span id="seconds">۰۰</span>
+      <small>ثانیه</small>
+    </div>
+  </div>
+
+  <div class="countdown-note" id="countdown-note"></div>
+</div>
+
+        <div class="divider"></div>
+
+        <div class="details">
+            <h2>زمان و مکان جشن</h2>
+            <p><strong>شنبه ۲۵ شهریور ماه</strong></p>
+            <p>ساعت ۱۹:۰۰ الی ۲۲:۰۰</p>
+            <p>تالار پذیرایی هما</p>
+            <p class="address" style="font-size: 0.9em; color: #888;">کرج، ابتدای جاده فردیس، نرسیده به چهارراه سرحدآباد</p>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="https://maps.app.goo.gl/xvn4msvyTkYuFReM8" class="btn" target="_blank">📍 مسیریابی با گوگل مپ</a>
+            <a href="https://nshn.ir/10rbv7pXOxLzv9" class="btn" target="_blank">📍 مسیریابی با نشان</a>
+            <a href="https://balad.ir/p/2RzU17DnwwEWj9" class="btn" target="_blank">📍 مسیریابی با بلد</a>
+        </div>
+
+        
+        <footer>
+            <p>❤️ چشم به راه دیدارتان هستیم ❤️</p>
+        </footer>
+    </div>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+  const flowers = ["🌸","🌺","🌼","💮","🌷"]; // شکل‌های مختلف گل
+  let interval = setInterval(() => {
+    const flower = document.createElement("div");
+    flower.classList.add("flower");
+    flower.textContent = flowers[Math.floor(Math.random() * flowers.length)];
+    flower.style.left = Math.random() * 100 + "vw";     // جای تصادفی
+    flower.style.animationDuration = (Math.random() * 3 + 2) + "s"; // سرعت متفاوت
+    document.body.appendChild(flower);
+
+    // بعد از ۵ ثانیه گل حذف بشه
+    setTimeout(() => flower.remove(), 5000);
+  }, 200);
+
+  // بعد از ۳ ثانیه بارش متوقف بشه
+  setTimeout(() => clearInterval(interval), 3000);
+});
+// تاریخ مقصد: ۲۵ شهریور ۱۴۰۴ برابر با 2025-09-15، ساعت 19 به وقت تهران (UTC+03:30)
+const target = new Date('2025-09-15T19:00:00+03:30');
+
+// تبدیل ارقام انگلیسی به فارسی
+function toPersianDigits(input){
+  const map = '۰۱۲۳۴۵۶۷۸۹';
+  return String(input).replace(/\d/g, d => map[d]);
+}
+
+// پد کردن با صفر تا دو رقم
+function pad2(n){
+  return n.toString().padStart(2,'0');
+}
+
+const el = {
+  d: document.getElementById('days'),
+  h: document.getElementById('hours'),
+  m: document.getElementById('minutes'),
+  s: document.getElementById('seconds'),
+  note: document.getElementById('countdown-note')
+};
+
+function update(){
+  const now = new Date();
+  let diff = target - now;
+
+  if (diff <= 0){
+    el.d.textContent = toPersianDigits('00');
+    el.h.textContent = toPersianDigits('00');
+    el.m.textContent = toPersianDigits('00');
+    el.s.textContent = toPersianDigits('00');
+    el.note.textContent = 'رسیدیم — لحظه‌ی عاشقی شروع شد!';
+    clearInterval(timer);
+    return;
+  }
+
+  const day = 24 * 60 * 60 * 1000;
+  const hour = 60 * 60 * 1000;
+  const minute = 60 * 1000;
+
+  const days = Math.floor(diff / day);
+  diff %= day;
+
+  const hours = Math.floor(diff / hour);
+  diff %= hour;
+
+  const minutes = Math.floor(diff / minute);
+  diff %= minute;
+
+  const seconds = Math.floor(diff / 1000);
+
+  el.d.textContent = toPersianDigits(days);
+  el.h.textContent = toPersianDigits(pad2(hours));
+  el.m.textContent = toPersianDigits(pad2(minutes));
+  el.s.textContent = toPersianDigits(pad2(seconds));
+
+  el.note.textContent = '';
+}
+
+update();
+const timer = setInterval(update, 1000);
+</script>
+</body>
+</html>
